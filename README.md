@@ -124,6 +124,8 @@ Raw history remains in SQLite, but the full database is never sent to DeepSeek. 
 
 Credentials are loaded from environment variables. SQLite databases, backups, logs, caches, and virtual environments are ignored by Git. Client history stays in the configured local database. Trusted contacts receive no automatic AI replies and are excluded from lead processing by default. Logs use metadata rather than full message content by default.
 
+For responsible vulnerability disclosure, see [SECURITY.md](SECURITY.md). Never include real credentials, private chat exports, or unredacted user data in public issues or pull requests.
+
 ## Deployment
 
 This is a persistent long-polling Python service, not a serverless function. Use a Linux VPS with persistent storage and systemd:
